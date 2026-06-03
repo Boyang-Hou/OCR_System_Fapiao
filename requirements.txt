@@ -1,0 +1,23 @@
+# OCR System Demo — Dependencies
+# Install: pip install -r requirements.txt
+
+# PDF handling
+pymupdf>=1.23.0          # fitz — PDF to image
+
+# OCR engine
+paddlepaddle>=3.0.0      # CPU build; for GPU: paddlepaddle-gpu
+paddleocr>=3.6.0         # PP-OCRv5
+
+# Image processing
+opencv-python>=4.8.0     # red seal removal, deskew
+Pillow>=10.0.0
+numpy>=1.24.0
+
+# Output / utilities
+colorama>=0.4.6
+openpyxl>=3.1.0          # Excel export
+pandas>=2.0.0
+python-dateutil>=2.8.0   # date parsing (Chinese + English formats)
+matplotlib>=3.7.0        # validation charts
+seaborn>=0.12.0
+jinja2>=3.1.0            # HTML report template

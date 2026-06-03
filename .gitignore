@@ -1,0 +1,32 @@
+# ───── 机密数据：绝不上传 ─────
+售后拍凭/
+excel_result/
+samples/
+*.pdf
+*.xlsx
+*.xls
+
+# OCR 原始输出（涉密）
+*.jsonl
+
+# ───── 密钥 / 本地配置 ─────
+.env
+.env.*
+!.env.example
+.claude/
+
+# ───── Python ─────
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+.ipynb_checkpoints/
+
+# ───── 编辑器 / 系统 ─────
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
